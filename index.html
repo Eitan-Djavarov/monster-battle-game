@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG AI Battle</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="game-container">
+            <h1>RPG combat</h1>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h3>Hero</h3>
+                    <div class="avatar-container">
+                        <img id="player-avatar" src="" alt="Hero">
+                    </div>
+                    <div class="hp-bar-bg">
+                        <div id="player-hp-fill" class="hp-fill"></div>
+                    </div>
+                    <div id="player-hp-text" class="hp-text">100 / 100</div>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="enemy-name">Enemy</h3>
+                    <div class="avatar-container">
+                        <img id="enemy-avatar" src="" alt="Enemy">
+                    </div>
+                    <div class="hp-bar-bg">
+                        <div id="enemy-hp-fill" class="hp-fill"></div>
+                    </div>
+                    <div id="enemy-hp-text" class="hp-text">80 / 80</div>
+                </div>
+            </div>
+
+            <div class="difficulty-container">
+                <label for="difficulty">Select Difficulty:</label>
+                <select id="difficulty">
+                    <option value="1">Easy (Weak Monster)</option>
+                    <option value="1.5" selected>Normal (Standard)</option>
+                    <option value="2.5">Hard (Elite Monster)</option>
+                    <option value="5">Nightmare (Boss Fight)</option>
+                </select>
+            </div>
+
+            <div class="battle-section">
+                <div id="battle-log" class="log-window">The battle begins! Press attack...</div>
+                
+                <div class="controls">
+                    <button id="attack-btn" class="btn">Attack</button>
+                    <button id="reset-btn" class="btn hidden">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
